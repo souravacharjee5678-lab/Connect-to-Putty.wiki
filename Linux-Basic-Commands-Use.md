@@ -21,4 +21,11 @@
 
 <img width="862" height="497" alt="image" src="https://github.com/user-attachments/assets/9178dc59-2218-4e98-b5f7-22e63f67d05a" />
 
+# To Copy File oracle1.txt to oracle3.txt 
+
+<img width="1401" height="387" alt="image" src="https://github.com/user-attachments/assets/bd7b09b5-2c53-4b66-93b4-5b716b254f17" />
+
+
+
+
 
