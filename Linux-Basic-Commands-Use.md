@@ -14,3 +14,7 @@
 # To read to modify file 
 <img width="1037" height="502" alt="image" src="https://github.com/user-attachments/assets/98b61a81-c60d-41c1-83f8-114795bc3739" />
 
+# To Switch user from Sourav to Oracle 
+<img width="795" height="620" alt="image" src="https://github.com/user-attachments/assets/934e58bf-a167-495d-9a1c-eb7deac64ee6" />
+
+
