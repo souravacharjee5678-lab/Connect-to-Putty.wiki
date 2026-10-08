@@ -17,4 +17,8 @@
 # To Switch user from Sourav to Oracle 
 <img width="795" height="620" alt="image" src="https://github.com/user-attachments/assets/934e58bf-a167-495d-9a1c-eb7deac64ee6" />
 
+# To check Present working directory 
+
+<img width="862" height="497" alt="image" src="https://github.com/user-attachments/assets/9178dc59-2218-4e98-b5f7-22e63f67d05a" />
+
 
