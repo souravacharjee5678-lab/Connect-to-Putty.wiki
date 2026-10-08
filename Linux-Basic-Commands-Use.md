@@ -25,6 +25,10 @@
 
 <img width="1401" height="387" alt="image" src="https://github.com/user-attachments/assets/bd7b09b5-2c53-4b66-93b4-5b716b254f17" />
 
+# to rename file from oracle3.txt to oracle5.txt
+
+<img width="1607" height="502" alt="image" src="https://github.com/user-attachments/assets/d241979e-a2d6-438d-838b-e853ee7ea00f" />
+
 
 
 
