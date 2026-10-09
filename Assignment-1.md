@@ -36,6 +36,13 @@
  
 <img width="1337" height="465" alt="image" src="https://github.com/user-attachments/assets/4f6738e9-bba7-428e-87a5-c179e3db0b4d" />
 
+# Question 8
+
+# Copied file name test.txt to backup directory 
+
+<img width="1442" height="420" alt="image" src="https://github.com/user-attachments/assets/27864db2-a104-469c-8254-1862b8fcd2c6" />
+
+
 
 
 
