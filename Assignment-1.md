@@ -68,6 +68,14 @@
 
 <img width="1596" height="502" alt="image" src="https://github.com/user-attachments/assets/b3acecf4-f178-4d10-90cf-677dee3510ac" />
 
+# Question 15 
+
+# Deleted an empty directory named temp
+
+ 
+<img width="1482" height="467" alt="image" src="https://github.com/user-attachments/assets/015d2284-487b-4b7b-99a7-a1d484e15489" />
+
+
 
 
 
