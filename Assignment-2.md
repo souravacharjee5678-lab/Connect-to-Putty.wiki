@@ -10,5 +10,12 @@
 
 <img width="1742" height="672" alt="image" src="https://github.com/user-attachments/assets/9a439253-58a5-4b2c-995e-b6c942550aa9" />
 
+# Question 18 
+
+# Runned the top command and identified anyone running processes 
+
+<img width="1887" height="617" alt="image" src="https://github.com/user-attachments/assets/92ebafc5-7da1-481b-9f42-8c10f3cf7a94" />
+
+
 
  
