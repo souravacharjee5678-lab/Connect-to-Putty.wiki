@@ -42,6 +42,13 @@
 
 <img width="1442" height="420" alt="image" src="https://github.com/user-attachments/assets/27864db2-a104-469c-8254-1862b8fcd2c6" />
 
+# Question 9 
+
+# Copied file test.txt from backup directory into the project directory 
+
+<img width="1262" height="446" alt="image" src="https://github.com/user-attachments/assets/48c91a9b-bcad-472c-a677-a7f158104eb8" />
+
+
 
 
 
