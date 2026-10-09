@@ -48,6 +48,13 @@
 
 <img width="1262" height="446" alt="image" src="https://github.com/user-attachments/assets/48c91a9b-bcad-472c-a677-a7f158104eb8" />
 
+# Question 10
+
+# Copied the Entire project Directory and created a new directory named project_backup 
+
+<img width="1697" height="685" alt="image" src="https://github.com/user-attachments/assets/3d37d552-d80e-415c-ab2d-96fc7a02309c" />
+
+
 
 
 
