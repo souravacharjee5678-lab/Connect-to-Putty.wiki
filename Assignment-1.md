@@ -23,4 +23,11 @@
 
 <img width="951" height="247" alt="image" src="https://github.com/user-attachments/assets/07c1a461-ec2c-4e08-8979-52d3fb5739d5" />
 
+# question 5
+
+# to display the contents of linux_tab in long listing format using ls command 
+
+<img width="1707" height="345" alt="image" src="https://github.com/user-attachments/assets/f608c766-68e6-4833-a54f-57f55bb0bc70" />
+
+
 
