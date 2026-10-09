@@ -54,6 +54,13 @@
 
 <img width="1697" height="685" alt="image" src="https://github.com/user-attachments/assets/3d37d552-d80e-415c-ab2d-96fc7a02309c" />
 
+# Question 11
+
+# Moved test.txt from the project directory to the logs directory 
+
+
+<img width="1162" height="407" alt="image" src="https://github.com/user-attachments/assets/d3949c89-595c-47dd-a0f6-fc52b7fc9cd0" />
+
 
 
 
