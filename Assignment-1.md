@@ -74,6 +74,13 @@
 
 <img width="1802" height="667" alt="image" src="https://github.com/user-attachments/assets/e82af085-4298-4d43-8bbf-00d3bfe5e89f" />
 
+# Question 14 
+
+# Deleted old.txt file from the logs directory 
+
+<img width="1557" height="395" alt="image" src="https://github.com/user-attachments/assets/4d52aa7e-c2d9-4786-8ebc-0aca7b97643e" />
+
+
 
 # Question 15 
 
