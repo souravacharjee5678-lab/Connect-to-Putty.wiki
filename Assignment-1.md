@@ -68,6 +68,13 @@
 
 <img width="1596" height="502" alt="image" src="https://github.com/user-attachments/assets/b3acecf4-f178-4d10-90cf-677dee3510ac" />
 
+# Question 13
+
+# to move the project_archive directory inside the backup directory 
+
+<img width="1802" height="667" alt="image" src="https://github.com/user-attachments/assets/e82af085-4298-4d43-8bbf-00d3bfe5e89f" />
+
+
 # Question 15 
 
 # Deleted an empty directory named temp
