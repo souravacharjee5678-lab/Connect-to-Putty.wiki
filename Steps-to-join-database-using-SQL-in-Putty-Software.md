@@ -14,5 +14,9 @@
 4. set lin 200 pages 200 
 <img width="1442" height="527" alt="image" src="https://github.com/user-attachments/assets/20baba44-2d02-4ee4-93b7-dec27a1da46c" />
 
+5. show user; 
+
+<img width="1297" height="608" alt="image" src="https://github.com/user-attachments/assets/89aeec07-86a0-40e4-b236-6aa89e2e3c9e" />
+
 
 
