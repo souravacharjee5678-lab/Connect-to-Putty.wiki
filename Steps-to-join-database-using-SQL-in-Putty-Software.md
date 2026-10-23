@@ -11,3 +11,8 @@
   
 <img width="1882" height="683" alt="image" src="https://github.com/user-attachments/assets/47f5f724-0942-4166-a8bd-6ab4594ba976" />
 
+4. set lin 200 pages 200 
+<img width="1442" height="527" alt="image" src="https://github.com/user-attachments/assets/20baba44-2d02-4ee4-93b7-dec27a1da46c" />
+
+
+
