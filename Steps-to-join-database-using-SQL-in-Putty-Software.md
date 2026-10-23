@@ -26,6 +26,11 @@
 
 <img width="1911" height="802" alt="image" src="https://github.com/user-attachments/assets/d1c66f68-1d87-48c2-a2fa-e3b95982e942" />
 
+8. select * from EMP where ENAME = 'SMITH';
+
+
+<img width="1918" height="662" alt="image" src="https://github.com/user-attachments/assets/1e651e63-0e95-42f6-b0be-820deefec04b" />
+
 
 
 
