@@ -18,5 +18,9 @@
 
 <img width="1297" height="608" alt="image" src="https://github.com/user-attachments/assets/89aeec07-86a0-40e4-b236-6aa89e2e3c9e" />
 
+6. select * from tab;
+
+<img width="1538" height="865" alt="image" src="https://github.com/user-attachments/assets/19c36074-2429-4952-a721-1aef33e5253f" />
+
 
 
