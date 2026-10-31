@@ -39,7 +39,14 @@
 
 # Displayed employees whose sal is not equal to 3000
 
-<img width="1895" height="967" alt="image" src="https://github.com/user-attachments/assets/49e7d93a-ef4b-4dc0-9cb9-aaec4cb1f833" />
+<img width="1895" height="967" alt="image" src="https://github.com/user-attachments/assets/49e7d93a-ef4b-4dc0-9cb9-aaec4cb1f833" />  
+
+# Question 8.
+
+# Displayed employees belonging to Deptno 10 or 20 
+
+
+<img width="1901" height="762" alt="image" src="https://github.com/user-attachments/assets/771dde28-702a-4e87-9dc8-f5edcfe06a89" />
 
 
 
