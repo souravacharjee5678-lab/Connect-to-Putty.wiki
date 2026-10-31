@@ -16,6 +16,13 @@
 
 <img width="1227" height="967" alt="image" src="https://github.com/user-attachments/assets/e600f4fd-3c4d-477c-8a28-54d0f1c6704c" />
 
+# Question 4. 
+
+# Displayed employees whose sal is greater than 3000 
+
+<img width="1897" height="637" alt="image" src="https://github.com/user-attachments/assets/49bfb9ed-de52-47ae-a080-25fe9c6de958" />
+
+
 
 
 
