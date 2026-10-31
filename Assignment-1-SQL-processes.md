@@ -35,6 +35,13 @@
 
 <img width="1825" height="527" alt="image" src="https://github.com/user-attachments/assets/603d5e1d-130d-4002-908f-9b527e2977e1" />
 
+# Question 7.
+
+# Displayed employees whose sal is not equal to 3000
+
+<img width="1895" height="967" alt="image" src="https://github.com/user-attachments/assets/49e7d93a-ef4b-4dc0-9cb9-aaec4cb1f833" />
+
+
 
 
 
