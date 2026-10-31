@@ -22,6 +22,13 @@
 
 <img width="1897" height="637" alt="image" src="https://github.com/user-attachments/assets/49bfb9ed-de52-47ae-a080-25fe9c6de958" />
 
+# Question 5. 
+
+# Displayed employees whose salary is less than 3000 
+
+<img width="1881" height="957" alt="image" src="https://github.com/user-attachments/assets/e399d759-837a-407c-b9c4-bbc0e3cb796d" />
+
+
 
 
 
