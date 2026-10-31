@@ -16,3 +16,10 @@
 
 <img width="1891" height="801" alt="image" src="https://github.com/user-attachments/assets/45059b69-4b8d-416e-bb14-5a8ca828da3f" />
 
+# Question 4 
+
+# Displayed employees whose Deptno is equal to 20 
+
+<img width="1857" height="921" alt="image" src="https://github.com/user-attachments/assets/165915be-1ef8-4043-a644-5f426a3b659c" />
+
+
