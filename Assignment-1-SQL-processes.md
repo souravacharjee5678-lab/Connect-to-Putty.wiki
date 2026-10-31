@@ -28,6 +28,12 @@
 
 <img width="1881" height="957" alt="image" src="https://github.com/user-attachments/assets/e399d759-837a-407c-b9c4-bbc0e3cb796d" />
 
+# Question 6. 
+
+# Displayed employees whose sal is equal to 4000 
+
+
+<img width="1825" height="527" alt="image" src="https://github.com/user-attachments/assets/603d5e1d-130d-4002-908f-9b527e2977e1" />
 
 
 
