@@ -10,6 +10,14 @@
 
 <img width="1876" height="640" alt="image" src="https://github.com/user-attachments/assets/90cd02c7-7494-4e82-9f4c-2a8aa3c31992" />
 
+# Question 3. 
+
+# Displayed employees empno,ename and deptno
+
+<img width="1227" height="967" alt="image" src="https://github.com/user-attachments/assets/e600f4fd-3c4d-477c-8a28-54d0f1c6704c" />
+
+
+
 
 
 
