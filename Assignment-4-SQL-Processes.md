@@ -19,4 +19,12 @@
  
 <img width="1881" height="962" alt="image" src="https://github.com/user-attachments/assets/f0a177e1-8607-4fa1-a7ba-bdc176bd301c" />
 
+  # Question 4
+
+  # Displayed half of each employee's monthly sal 
+
+   
+<img width="1890" height="547" alt="image" src="https://github.com/user-attachments/assets/511b53ce-33d8-4553-bc3d-45d8b1dcd02a" />
+
+
   
