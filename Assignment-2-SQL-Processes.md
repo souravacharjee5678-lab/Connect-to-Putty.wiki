@@ -22,4 +22,11 @@
 
 <img width="1857" height="921" alt="image" src="https://github.com/user-attachments/assets/165915be-1ef8-4043-a644-5f426a3b659c" />
 
+# Question 5 
+
+# Displayed employees whose empno is greater than 13 
+
+<img width="1867" height="341" alt="image" src="https://github.com/user-attachments/assets/cb2274c4-65a1-4fca-943a-e5a743cdd49f" />
+
+
 
