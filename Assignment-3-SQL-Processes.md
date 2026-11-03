@@ -11,3 +11,9 @@
 
 <img width="1895" height="711" alt="image" src="https://github.com/user-attachments/assets/e600d343-1955-4cea-a71f-91caed918b08" />
 
+# Question 3
+
+# displayed employees whose sal is between 3000 and 5000 
+<img width="1882" height="687" alt="image" src="https://github.com/user-attachments/assets/84b03451-c716-4fbc-acd0-8775023e7c95" />
+
+
