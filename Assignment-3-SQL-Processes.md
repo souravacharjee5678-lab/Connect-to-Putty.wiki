@@ -16,4 +16,10 @@
 # displayed employees whose sal is between 3000 and 5000 
 <img width="1882" height="687" alt="image" src="https://github.com/user-attachments/assets/84b03451-c716-4fbc-acd0-8775023e7c95" />
 
+# Question 4 
+
+# Displayed employees who do not belong to deptno 20 
+<img width="1887" height="832" alt="image" src="https://github.com/user-attachments/assets/f5c439eb-1fca-40f7-bead-c2d05cfe83cd" />
+
+
 
