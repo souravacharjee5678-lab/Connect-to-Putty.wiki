@@ -8,3 +8,7 @@
 # 
 <img width="1885" height="707" alt="image" src="https://github.com/user-attachments/assets/4528e040-05d7-40f7-ab4f-9e3c3e252122" />
 
+# 3. Selected employees where salary is not equal to 
+ # 
+<img width="1885" height="717" alt="image" src="https://github.com/user-attachments/assets/f8ccf577-48a1-40c4-b28d-fbbadfdb3218" />
+
