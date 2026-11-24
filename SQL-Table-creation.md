@@ -9,3 +9,8 @@
   
 <img width="1830" height="887" alt="image" src="https://github.com/user-attachments/assets/f9e9c72c-2c2d-45db-8038-0abc279586af" />
 
+# Inserted Values ID No, Name, Sal in 3rd row 
+
+<img width="1886" height="877" alt="image" src="https://github.com/user-attachments/assets/e1a70f32-e856-4eef-98b3-0e4f5e8fed51" />
+
+
