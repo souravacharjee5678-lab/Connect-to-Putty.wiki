@@ -5,4 +5,7 @@
 # Inserted values ID No,Name,Sal 
 <img width="1866" height="942" alt="image" src="https://github.com/user-attachments/assets/e4b3b3ac-22db-4241-9b9d-828358643af5" />
 
+# Inserted values ID No, Name, Sal in the 2nd row 
+  
+<img width="1830" height="887" alt="image" src="https://github.com/user-attachments/assets/f9e9c72c-2c2d-45db-8038-0abc279586af" />
 
