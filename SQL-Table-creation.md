@@ -17,5 +17,10 @@
 
 <img width="1891" height="842" alt="image" src="https://github.com/user-attachments/assets/665b15df-b764-41a0-95ec-d1283ab9b857" />
 
+# Inserted values ( &ID,&name,&sal)
+
+<img width="1891" height="630" alt="image" src="https://github.com/user-attachments/assets/537c28ed-d41c-486f-a2b2-a02b593e55d7" />
+
+
 
 
