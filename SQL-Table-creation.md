@@ -21,6 +21,11 @@
 
 <img width="1891" height="630" alt="image" src="https://github.com/user-attachments/assets/537c28ed-d41c-486f-a2b2-a02b593e55d7" />
 
+# Updated a18 entered salary= 3900 and id= 2000
+
+<img width="1861" height="926" alt="image" src="https://github.com/user-attachments/assets/f1ca1b18-f429-4fa5-b1e1-b0bc82fd8c6f" />
+
+
 
 
 
