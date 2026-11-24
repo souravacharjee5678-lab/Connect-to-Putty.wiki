@@ -13,4 +13,9 @@
 
 <img width="1886" height="877" alt="image" src="https://github.com/user-attachments/assets/e1a70f32-e856-4eef-98b3-0e4f5e8fed51" />
 
+# Inserted values ID No , Name , Sal in 4th row 
+
+<img width="1891" height="842" alt="image" src="https://github.com/user-attachments/assets/665b15df-b764-41a0-95ec-d1283ab9b857" />
+
+
 
