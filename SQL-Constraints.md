@@ -2,3 +2,9 @@
 
  
 <img width="1886" height="927" alt="image" src="https://github.com/user-attachments/assets/3f613565-5bed-4e11-a765-fef6b797e33e" />
+
+2. Inserted values ots1
+
+ 
+<img width="1881" height="951" alt="image" src="https://github.com/user-attachments/assets/9bc71a2b-90ad-46fc-b41d-b0941fe76ba9" />
+
