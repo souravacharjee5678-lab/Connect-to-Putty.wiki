@@ -8,3 +8,7 @@
  
 <img width="1881" height="951" alt="image" src="https://github.com/user-attachments/assets/9bc71a2b-90ad-46fc-b41d-b0941fe76ba9" />
 
+3. Created table ots2 with  roll number unique, varchar2,sal number 
+<img width="1896" height="851" alt="image" src="https://github.com/user-attachments/assets/1f99c019-4a8e-49d6-b60d-1f87aab7dd5d" />
+
+
