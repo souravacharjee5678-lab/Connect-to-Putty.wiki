@@ -13,5 +13,10 @@
 
 <img width="1912" height="1010" alt="image" src="https://github.com/user-attachments/assets/1b37a13e-752e-4c73-9834-f40eddd16453" />
 
+4. Configuring VBox GAs 
+
+<img width="1907" height="990" alt="image" src="https://github.com/user-attachments/assets/1c32bbe0-945a-4165-bf4b-657fe1630040" />
+
+
 
 
