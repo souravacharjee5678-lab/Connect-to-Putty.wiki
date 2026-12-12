@@ -17,6 +17,11 @@
 
 <img width="1907" height="990" alt="image" src="https://github.com/user-attachments/assets/1c32bbe0-945a-4165-bf4b-657fe1630040" />
 
+4. Installed Oracle Linux in Virtual Box 
+<img width="1911" height="992" alt="image" src="https://github.com/user-attachments/assets/220d568f-5606-4959-9036-3d0a42a52b6f" />
+
+ 
+
 
 
 
